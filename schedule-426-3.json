@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T12:39:09.797913+07:00",
+  "generated_at": "2026-12-02T20:01:45.855471+07:00",
   "group": "426-3",
   "total_lessons": 312,
-  "total_days": 103,
+  "total_days": 102,
   "days": {
     "2026-09-01": [
       {
@@ -5385,6 +5385,23 @@
         "summary": "ЛАБ 🟣 Информатика",
         "subgroup": "подгруппа а",
         "uid": "tusur-681730-20261225@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 5,
+        "time_start": "16:45",
+        "time_end": "18:20",
+        "subject": "Введение в профессию",
+        "short_subject": "Введение в профессию",
+        "lesson_type": "Практика",
+        "teacher": "Ехлаков Юрий Поликарпович",
+        "room": "129",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 129",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 Введение в профессию",
+        "subgroup": "",
+        "uid": "tusur-692318-20261225@timetable.tusur.ru"
       }
     ],
     "2026-12-26": [
@@ -5493,25 +5510,6 @@
         "summary": "ПРАК 🔵 ПИТР",
         "subgroup": "",
         "uid": "tusur-681724-20261230@timetable.tusur.ru"
-      }
-    ],
-    "2026-12-31": [
-      {
-        "pair_num": 4,
-        "time_start": "15:00",
-        "time_end": "16:35",
-        "subject": "Введение в профессию",
-        "short_subject": "Введение в профессию",
-        "lesson_type": "Практика",
-        "teacher": "Ехлаков Юрий Поликарпович",
-        "room": "129",
-        "building": "ФЭТ",
-        "location": "📍 ФЭТ 129",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 Введение в профессию",
-        "subgroup": "",
-        "uid": "tusur-681748-20261231@timetable.tusur.ru"
       }
     ]
   }
