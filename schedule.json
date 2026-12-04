@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:05:56.661784+07:00",
+  "generated_at": "2026-12-05T05:23:58.181249+07:00",
   "group": "426топ-4",
   "total_lessons": 283,
   "total_days": 85,
@@ -4510,38 +4510,21 @@
         "uid": "tusur-682002-20261210@timetable.tusur.ru"
       },
       {
-        "pair_num": 4,
-        "time_start": "15:00",
-        "time_end": "16:35",
-        "subject": "Дискретная математика",
-        "short_subject": "Дискретка",
-        "lesson_type": "Практика",
-        "teacher": "Синчинова Людмила Иосифовна",
-        "room": "418",
-        "building": "ФЭТ",
-        "location": "📍 ФЭТ 418",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 Дискретка",
-        "subgroup": "",
-        "uid": "tusur-681851-20261210@timetable.tusur.ru"
-      },
-      {
         "pair_num": 5,
         "time_start": "16:45",
         "time_end": "18:20",
         "subject": "Информатика",
         "short_subject": "Информатика",
         "lesson_type": "Лабораторная работа",
-        "teacher": "Пермякова Наталья Викторовна",
-        "room": "430",
-        "building": "ФЭТ",
-        "location": "📍 ФЭТ 430",
+        "teacher": "Перемитина Татьяна Олеговна",
+        "room": "",
+        "building": "",
+        "location": "",
         "status": "ACTIVE",
         "color_id": "3",
         "summary": "ЛАБ 🟣 Информатика",
         "subgroup": "подгруппа б",
-        "uid": "tusur-681847-20261210@timetable.tusur.ru"
+        "uid": "tusur-692489-20261210@timetable.tusur.ru"
       },
       {
         "pair_num": 6,
@@ -4704,6 +4687,23 @@
       }
     ],
     "2026-12-15": [
+      {
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
+        "subject": "Дискретная математика",
+        "short_subject": "Дискретка",
+        "lesson_type": "Практика",
+        "teacher": "Синчинова Людмила Иосифовна",
+        "room": "430",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 430",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 Дискретка",
+        "subgroup": "",
+        "uid": "tusur-692498-20261215@timetable.tusur.ru"
+      },
       {
         "pair_num": 3,
         "time_start": "13:15",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:08:27.695201+07:00",
+  "generated_at": "2026-12-05T05:26:18.758167+07:00",
   "group": "426топ-2",
   "total_lessons": 280,
   "total_days": 84,
@@ -4317,23 +4317,6 @@
         "summary": "ПРАК 🔵 Математика",
         "subgroup": "",
         "uid": "tusur-681817-20261209@timetable.tusur.ru"
-      },
-      {
-        "pair_num": 4,
-        "time_start": "15:00",
-        "time_end": "16:35",
-        "subject": "Дискретная математика",
-        "short_subject": "Дискретка",
-        "lesson_type": "Практика",
-        "teacher": "Синчинова Людмила Иосифовна",
-        "room": "418",
-        "building": "ФЭТ",
-        "location": "📍 ФЭТ 418",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 Дискретка",
-        "subgroup": "",
-        "uid": "tusur-681825-20261209@timetable.tusur.ru"
       }
     ],
     "2026-12-10": [
@@ -4599,6 +4582,23 @@
         "summary": "ЛЕК 🟢 История",
         "subgroup": "",
         "uid": "tusur-681482-20261215@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 4,
+        "time_start": "15:00",
+        "time_end": "16:35",
+        "subject": "Дискретная математика",
+        "short_subject": "Дискретка",
+        "lesson_type": "Практика",
+        "teacher": "Синчинова Людмила Иосифовна",
+        "room": "130",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 130",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 Дискретка",
+        "subgroup": "",
+        "uid": "tusur-692501-20261215@timetable.tusur.ru"
       },
       {
         "pair_num": 5,
