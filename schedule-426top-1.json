@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T05:19:25.108846+07:00",
+  "generated_at": "2026-12-08T11:04:38.822344+07:00",
   "group": "426топ-1",
   "total_lessons": 280,
-  "total_days": 84,
+  "total_days": 83,
   "days": {
     "2026-09-07": [
       {
@@ -4270,7 +4270,7 @@
         "subject": "Основы искусственного интеллекта",
         "short_subject": "ОИИ",
         "lesson_type": "Лекция",
-        "teacher": "Тикшаев Иван Денисович",
+        "teacher": "Кульшин Роман Сергеевич",
         "room": "412",
         "building": "ФЭТ",
         "location": "📍 ФЭТ 412",
@@ -4278,7 +4278,7 @@
         "color_id": "10",
         "summary": "ЛЕК 🟢 ОИИ",
         "subgroup": "",
-        "uid": "tusur-681836-20261207@timetable.tusur.ru"
+        "uid": "tusur-692552-20261207@timetable.tusur.ru"
       }
     ],
     "2026-12-08": [
@@ -4340,7 +4340,7 @@
         "subject": "Информатика",
         "short_subject": "Информатика",
         "lesson_type": "Лабораторная работа",
-        "teacher": "Пермякова Наталья Викторовна",
+        "teacher": "Перемитина Татьяна Олеговна",
         "room": "407",
         "building": "ФЭТ",
         "location": "📍 ФЭТ 407",
@@ -4429,15 +4429,15 @@
         "subject": "Основы искусственного интеллекта",
         "short_subject": "ОИИ",
         "lesson_type": "Практика",
-        "teacher": "Тикшаев Иван Денисович",
-        "room": "407",
+        "teacher": "Загороднева Елена Константиновна",
+        "room": "409",
         "building": "ФЭТ",
-        "location": "📍 ФЭТ 407",
+        "location": "📍 ФЭТ 409",
         "status": "ACTIVE",
         "color_id": "9",
         "summary": "ПРАК 🔵 ОИИ",
         "subgroup": "",
-        "uid": "tusur-681883-20261210@timetable.tusur.ru"
+        "uid": "tusur-692553-20261210@timetable.tusur.ru"
       },
       {
         "pair_num": 5,
@@ -4446,15 +4446,15 @@
         "subject": "Основы искусственного интеллекта",
         "short_subject": "ОИИ",
         "lesson_type": "Практика",
-        "teacher": "Тикшаев Иван Денисович",
-        "room": "407",
+        "teacher": "Загороднева Елена Константиновна",
+        "room": "409",
         "building": "ФЭТ",
-        "location": "📍 ФЭТ 407",
+        "location": "📍 ФЭТ 409",
         "status": "ACTIVE",
         "color_id": "9",
         "summary": "ПРАК 🔵 ОИИ",
         "subgroup": "",
-        "uid": "tusur-681882-20261210@timetable.tusur.ru"
+        "uid": "tusur-692554-20261210@timetable.tusur.ru"
       }
     ],
     "2026-12-11": [
@@ -4667,6 +4667,23 @@
         "summary": "СРС ⚪ Математика",
         "subgroup": "",
         "uid": "tusur-689845-20261215@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 5,
+        "time_start": "16:45",
+        "time_end": "18:20",
+        "subject": "Основы российской государственности",
+        "short_subject": "ОРГ",
+        "lesson_type": "Практика",
+        "teacher": "Пустоварова Анна Олеговна",
+        "room": "418",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 418",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 ОРГ",
+        "subgroup": "",
+        "uid": "tusur-692622-20261215@timetable.tusur.ru"
       }
     ],
     "2026-12-16": [
@@ -4741,9 +4758,9 @@
     ],
     "2026-12-17": [
       {
-        "pair_num": 2,
-        "time_start": "10:40",
-        "time_end": "12:15",
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
         "subject": "Математика",
         "short_subject": "Математика",
         "lesson_type": "Самостоятельная работа",
@@ -4755,7 +4772,24 @@
         "color_id": "8",
         "summary": "СРС ⚪ Математика",
         "subgroup": "",
-        "uid": "tusur-691206-20261217@timetable.tusur.ru"
+        "uid": "tusur-692573-20261217@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
+        "subject": "История России",
+        "short_subject": "История",
+        "lesson_type": "Практика",
+        "teacher": "Попов Юрий Павлович",
+        "room": "129",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 129",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 История",
+        "subgroup": "",
+        "uid": "tusur-692620-20261217@timetable.tusur.ru"
       },
       {
         "pair_num": 3,
@@ -4807,42 +4841,6 @@
         "summary": "ЛАБ 🟣 Информатика",
         "subgroup": "подгруппа б",
         "uid": "tusur-682133-20261217@timetable.tusur.ru"
-      }
-    ],
-    "2026-12-18": [
-      {
-        "pair_num": 1,
-        "time_start": "08:50",
-        "time_end": "10:25",
-        "subject": "История России",
-        "short_subject": "История",
-        "lesson_type": "Практика",
-        "teacher": "Попов Юрий Павлович",
-        "room": "410",
-        "building": "ГК",
-        "location": "📍 ГК 410",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 История",
-        "subgroup": "",
-        "uid": "tusur-681859-20261218@timetable.tusur.ru"
-      },
-      {
-        "pair_num": 2,
-        "time_start": "11:00",
-        "time_end": "12:35",
-        "subject": "Основы российской государственности",
-        "short_subject": "ОРГ",
-        "lesson_type": "Практика",
-        "teacher": "Пустоварова Анна Олеговна",
-        "room": "331",
-        "building": "ГК",
-        "location": "📍 ГК 331",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 ОРГ",
-        "subgroup": "с 11:00",
-        "uid": "tusur-681876-20261218@timetable.tusur.ru"
       }
     ],
     "2026-12-19": [
