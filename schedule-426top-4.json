@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T11:03:20.015468+07:00",
+  "generated_at": "2026-12-09T08:13:02.307688+07:00",
   "group": "426топ-4",
   "total_lessons": 283,
-  "total_days": 85,
+  "total_days": 84,
   "days": {
     "2026-09-07": [
       {
@@ -4546,6 +4546,23 @@
     ],
     "2026-12-11": [
       {
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
+        "subject": "История России",
+        "short_subject": "История",
+        "lesson_type": "Практика",
+        "teacher": "Берсенев Максим Валерьевич",
+        "room": "304",
+        "building": "ГК",
+        "location": "📍 ГК 304",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 История",
+        "subgroup": "",
+        "uid": "tusur-692627-20261211@timetable.tusur.ru"
+      },
+      {
         "pair_num": 2,
         "time_start": "10:40",
         "time_end": "12:15",
@@ -4595,6 +4612,23 @@
         "summary": "ПРАК 🔵 ОРГ",
         "subgroup": "",
         "uid": "tusur-682015-20261211@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 5,
+        "time_start": "16:45",
+        "time_end": "18:20",
+        "subject": "Основы российской государственности",
+        "short_subject": "ОРГ",
+        "lesson_type": "Практика",
+        "teacher": "Пустоварова Анна Олеговна",
+        "room": "418",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 418",
+        "status": "ACTIVE",
+        "color_id": "9",
+        "summary": "ПРАК 🔵 ОРГ",
+        "subgroup": "",
+        "uid": "tusur-692628-20261211@timetable.tusur.ru"
       }
     ],
     "2026-12-12": [
@@ -4877,42 +4911,6 @@
         "summary": "ПРАК 🔵 Физ-ра",
         "subgroup": "",
         "uid": "tusur-682005-20261217@timetable.tusur.ru"
-      }
-    ],
-    "2026-12-18": [
-      {
-        "pair_num": 2,
-        "time_start": "10:40",
-        "time_end": "12:15",
-        "subject": "История России",
-        "short_subject": "История",
-        "lesson_type": "Практика",
-        "teacher": "Берсенев Максим Валерьевич",
-        "room": "323",
-        "building": "ГК",
-        "location": "📍 ГК 323",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 История",
-        "subgroup": "",
-        "uid": "tusur-681837-20261218@timetable.tusur.ru"
-      },
-      {
-        "pair_num": 5,
-        "time_start": "16:45",
-        "time_end": "18:20",
-        "subject": "Основы российской государственности",
-        "short_subject": "ОРГ",
-        "lesson_type": "Практика",
-        "teacher": "Пустоварова Анна Олеговна",
-        "room": "410",
-        "building": "ГК",
-        "location": "📍 ГК 410",
-        "status": "ACTIVE",
-        "color_id": "9",
-        "summary": "ПРАК 🔵 ОРГ",
-        "subgroup": "",
-        "uid": "tusur-687649-20261218@timetable.tusur.ru"
       }
     ],
     "2026-12-19": [
