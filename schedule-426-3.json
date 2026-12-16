@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T18:59:21.382655+07:00",
+  "generated_at": "2026-12-16T14:26:44.929597+07:00",
   "group": "426-3",
-  "total_lessons": 312,
-  "total_days": 102,
+  "total_lessons": 326,
+  "total_days": 110,
   "days": {
     "2026-09-01": [
       {
@@ -5510,6 +5510,260 @@
         "summary": "ПРАК 🔵 ПИТР",
         "subgroup": "",
         "uid": "tusur-681724-20261230@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-11": [
+      {
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
+        "subject": "Математика",
+        "short_subject": "Математика",
+        "lesson_type": "Экзамен",
+        "teacher": "Ельцова Тамара Александровна",
+        "room": "338",
+        "building": "РК",
+        "location": "📍 РК 338",
+        "status": "ACTIVE",
+        "color_id": "11",
+        "summary": "ЭКЗ 🔴 Математика",
+        "subgroup": "",
+        "uid": "tusur-694490-20270111@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
+        "subject": "Математика",
+        "short_subject": "Математика",
+        "lesson_type": "Экзамен",
+        "teacher": "Ельцова Тамара Александровна",
+        "room": "338",
+        "building": "РК",
+        "location": "📍 РК 338",
+        "status": "ACTIVE",
+        "color_id": "11",
+        "summary": "ЭКЗ 🔴 Математика",
+        "subgroup": "",
+        "uid": "tusur-694491-20270111@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-14": [
+      {
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
+        "subject": "Информатика",
+        "short_subject": "Информатика",
+        "lesson_type": "Экзамен",
+        "teacher": "Пермякова Наталья Викторовна",
+        "room": "430",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 430",
+        "status": "ACTIVE",
+        "color_id": "11",
+        "summary": "ЭКЗ 🔴 Информатика",
+        "subgroup": "",
+        "uid": "tusur-694494-20270114@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
+        "subject": "Информатика",
+        "short_subject": "Информатика",
+        "lesson_type": "Экзамен",
+        "teacher": "Пермякова Наталья Викторовна",
+        "room": "430",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 430",
+        "status": "ACTIVE",
+        "color_id": "11",
+        "summary": "ЭКЗ 🔴 Информатика",
+        "subgroup": "",
+        "uid": "tusur-694496-20270114@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-18": [
+      {
+        "pair_num": 3,
+        "time_start": "13:15",
+        "time_end": "14:50",
+        "subject": "Дискретная математика",
+        "short_subject": "Дискретка",
+        "lesson_type": "Экзамен",
+        "teacher": "Синчинова Людмила Иосифовна",
+        "room": "418",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 418",
+        "status": "ACTIVE",
+        "color_id": "11",
+        "summary": "ЭКЗ 🔴 Дискретка",
+        "subgroup": "",
+        "uid": "tusur-694516-20270118@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 4,
+        "time_start": "15:00",
+        "time_end": "16:35",
+        "subject": "Дискретная математика",
+        "short_subject": "Дискретка",
+        "lesson_type": "Экзамен",
+        "teacher": "Синчинова Людмила Иосифовна",
+        "room": "418",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 418",
+        "status": "ACTIVE",
+        "color_id": "11",
+        "summary": "ЭКЗ 🔴 Дискретка",
+        "subgroup": "",
+        "uid": "tusur-694517-20270118@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-20": [
+      {
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
+        "subject": "Иностранный язык",
+        "short_subject": "Английский",
+        "lesson_type": "Зачет с оценкой",
+        "teacher": "Космодемьянская Наталья Иннокентьевна",
+        "room": "404",
+        "building": "ГК",
+        "location": "📍 ГК 404",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 Английский",
+        "subgroup": "",
+        "uid": "tusur-694508-20270120@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
+        "subject": "Иностранный язык",
+        "short_subject": "Английский",
+        "lesson_type": "Зачет с оценкой",
+        "teacher": "Космодемьянская Наталья Иннокентьевна",
+        "room": "404",
+        "building": "ГК",
+        "location": "📍 ГК 404",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 Английский",
+        "subgroup": "",
+        "uid": "tusur-694509-20270120@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-21": [
+      {
+        "pair_num": 3,
+        "time_start": "13:15",
+        "time_end": "14:50",
+        "subject": "Основы российской государственности",
+        "short_subject": "ОРГ",
+        "lesson_type": "Зачет с оценкой",
+        "teacher": "Пустоварова Анна Олеговна",
+        "room": "304",
+        "building": "РК",
+        "location": "📍 РК 304",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 ОРГ",
+        "subgroup": "",
+        "uid": "tusur-694513-20270121@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 4,
+        "time_start": "15:00",
+        "time_end": "16:35",
+        "subject": "Основы российской государственности",
+        "short_subject": "ОРГ",
+        "lesson_type": "Зачет с оценкой",
+        "teacher": "Пустоварова Анна Олеговна",
+        "room": "304",
+        "building": "РК",
+        "location": "📍 РК 304",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 ОРГ",
+        "subgroup": "",
+        "uid": "tusur-694514-20270121@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-23": [
+      {
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
+        "subject": "История России",
+        "short_subject": "История",
+        "lesson_type": "Зачет с оценкой",
+        "teacher": "Афанасьев Александр Лукьянович",
+        "room": "418",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 418",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 История",
+        "subgroup": "",
+        "uid": "tusur-694511-20270123@timetable.tusur.ru"
+      },
+      {
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
+        "subject": "История России",
+        "short_subject": "История",
+        "lesson_type": "Зачет с оценкой",
+        "teacher": "Афанасьев Александр Лукьянович",
+        "room": "418",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 418",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 История",
+        "subgroup": "",
+        "uid": "tusur-694512-20270123@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-25": [
+      {
+        "pair_num": 3,
+        "time_start": "13:15",
+        "time_end": "14:50",
+        "subject": "Деловые коммуникации",
+        "short_subject": "Деловые коммуникации",
+        "lesson_type": "Зачет",
+        "teacher": "Крыгина Мария Викторовна",
+        "room": "337А",
+        "building": "РК",
+        "location": "📍 РК 337А",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 Деловые коммуникации",
+        "subgroup": "",
+        "uid": "tusur-694528-20270125@timetable.tusur.ru"
+      }
+    ],
+    "2027-01-26": [
+      {
+        "pair_num": 1,
+        "time_start": "08:50",
+        "time_end": "10:25",
+        "subject": "Введение в профессию",
+        "short_subject": "Введение в профессию",
+        "lesson_type": "Зачет",
+        "teacher": "Ехлаков Юрий Поликарпович",
+        "room": "409",
+        "building": "ФЭТ",
+        "location": "📍 ФЭТ 409",
+        "status": "ACTIVE",
+        "color_id": "5",
+        "summary": "ЗАЧ 🟡 Введение в профессию",
+        "subgroup": "",
+        "uid": "tusur-694533-20270126@timetable.tusur.ru"
       }
     ]
   }
