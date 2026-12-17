@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:32:59.211001+07:00",
+  "generated_at": "2026-12-18T02:35:11.932110+07:00",
   "group": "426топ-4",
   "total_lessons": 298,
   "total_days": 92,
@@ -5021,21 +5021,21 @@
     ],
     "2027-01-14": [
       {
-        "pair_num": 4,
-        "time_start": "15:00",
-        "time_end": "16:35",
+        "pair_num": 2,
+        "time_start": "10:40",
+        "time_end": "12:15",
         "subject": "Проектирование индивидуальной траектории развития в сфере ИТ",
         "short_subject": "ПИТР",
         "lesson_type": "Зачет",
         "teacher": "Загороднева Елена Константиновна",
-        "room": "418",
+        "room": "409",
         "building": "ФЭТ",
-        "location": "📍 ФЭТ 418",
+        "location": "📍 ФЭТ 409",
         "status": "ACTIVE",
         "color_id": "5",
         "summary": "ЗАЧ 🟡 ПИТР",
         "subgroup": "",
-        "uid": "tusur-694403-20270114@timetable.tusur.ru"
+        "uid": "tusur-697720-20270114@timetable.tusur.ru"
       }
     ],
     "2027-01-18": [
