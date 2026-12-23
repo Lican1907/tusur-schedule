@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T03:48:45.047588+07:00",
-  "date": "2026-12-23",
-  "weekday": 3,
+  "generated_at": "2026-12-24T03:34:57.870482+07:00",
+  "date": "2026-12-24",
+  "weekday": 4,
   "group": "426топ-2",
   "is_weekend": false,
   "pair_status": "before_classes",
   "current_pair": null,
   "next_pair": 1,
   "minutes_left_in_pair": null,
-  "minutes_until_next_pair": 302,
+  "minutes_until_next_pair": 316,
   "total_lessons_today": 0,
   "lessons": [],
   "beer_event": null
